@@ -31,8 +31,6 @@ qwen extensions install AceDataCloud/GPTImageQwenCode --ref v0.1.0-rc.5
 
 ![复制 API Key / Manage Keys](../_assets/tutorial/get-api-key-en.png)
 
-![创建独立 Key](../_assets/tutorial/create-api-key-en.png)
-
 以上为固定 SunoDify 教程中 2026-10-07 的真实脱敏 Ace 应用页截图，2026-10-18 复用；展示共用应用控件，不代表本扩展实测或你的账户权益。
 
 ## 3. 在原生隐藏输入框保存 Token
