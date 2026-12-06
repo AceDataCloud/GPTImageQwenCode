@@ -31,9 +31,7 @@ An optional [Ace catalog](https://github.com/AceDataCloud/AceDataCloudQwenCode) 
 
 ![Copy API Key or open Manage Keys](_assets/tutorial/get-api-key-en.png)
 
-![Create a dedicated integration key](_assets/tutorial/create-api-key-en.png)
-
-These are real redacted Ace application screenshots from the pinned SunoDify onboarding source dated 2026-10-07, copied 2026-10-18. They show shared application controls, not this extension's execution or your account entitlements.
+This is a real redacted Ace application screenshot from the pinned SunoDify onboarding source dated 2026-10-07, copied 2026-10-18. It shows shared application controls, not this extension's execution or your account entitlements.
 
 ## 3. Save the Token through native hidden input
 
