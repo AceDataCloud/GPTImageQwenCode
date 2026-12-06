@@ -14,7 +14,7 @@ Install **Node.js 22+**, [uv](https://docs.astral.sh/uv/getting-started/installa
 
 ```bash
 uvx --from mcp-openai-pro==2026.10.19.5 mcp-openai-pro --version
-qwen extensions install AceDataCloud/GPTImageQwenCode --ref v0.1.0-rc.5
+qwen extensions install AceDataCloud/GPTImageQwenCode --ref v0.1.0-rc.6
 ```
 
 The native manifest launches `uvx --from mcp-openai-pro==2026.10.19.5 mcp-openai-pro --profile gpt-image`. Review its process and permissions before installing. It communicates with Qwen over local stdio; the package uses the existing Ace API for requested business operations. There is no dedicated hosted GPT Image profile at the general OpenAI URL. Do not replace this entry with that URL if a download or process launch fails.
